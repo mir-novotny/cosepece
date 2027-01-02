@@ -1,0 +1,123 @@
+{
+  "verze_schematu": 1,
+  "tisk": 232,
+  "datum": "2027-01-02",
+  "model": "claude-sonnet-5-6 (Claude Code)",
+  "souhrn": "Nejdůležitější je titulek rozboru PN 1749: vynechává novou výjimku pro přístup k informačnímu systému školy i podmínku povolení a místo zákonného zástupce uvádí rodiče. Zkontrolována vysvětlení PN 1748, 1749, 1750 a 2722, rozbory AI u PN 1749, 1750 a 2722, rozbor návrhu a skóre; ostatní nálezy jsou drobnosti, důvod skóre sedí.",
+  "vysvetleni": [
+    {
+      "pn": 1748,
+      "verze": "2026-11-28 15:45:19",
+      "verdikt": "v_poradku",
+      "problemy": []
+    },
+    {
+      "pn": 1749,
+      "verze": "2026-11-28 15:45:09",
+      "verdikt": "drobnost",
+      "problemy": [
+        {
+          "pole": "co_se_meni",
+          "zavaznost": "nizka",
+          "popis": "Píše „komunikace dítěte s rodičem“, text změn ale mluví o zákonném zástupci, což nemusí být totéž. Podmínka povolení se navíc ve větě váže jen ke komunikaci, ačkoli ji text vyžaduje i u přístupu k informačnímu systému (pole po ji uvádí správně).",
+          "doklad": "za účelem komunikace se svým zákonným zástupcem",
+          "zdroj_dokladu": "pn:1749:text_zmen",
+          "oprava": "Zákaz mobilů by neplatil ani pro přístup k školnímu informačnímu systému, pokud by ho umožnila škola či školské zařízení, ani pro komunikaci se zákonným zástupcem, pokud by ji umožnil pedagog."
+        }
+      ]
+    },
+    {
+      "pn": 1750,
+      "verze": "2026-11-28 15:44:58",
+      "verdikt": "drobnost",
+      "problemy": [
+        {
+          "pole": "po",
+          "zavaznost": "nizka",
+          "popis": "„Diskusi o umělé inteligenci“ (stejně i v poli podle_predkladatele) je širší než text, který mluví o diskusi k regulaci umělé inteligence. Pole po dále neříká, čeho se má týkat regulace na úrovni EU (loot boxy a battle passy v hrách, ověřování věku a algoritmy sociálních sítí; pole podle_predkladatele zmiňuje jen obecně hry a sociální sítě), a u vzdělávání pedagogů neuvádí, že má být bezplatné a zaměřené na třídní a školní klima.",
+          "doklad": "mezirezortní odbornou diskusi k problematice regulace umělé inteligence",
+          "zdroj_dokladu": "pn:1750:text_zmen",
+          "oprava": "Doplnit „bezplatné vzdělávání pedagogů zaměřené na třídní a školní klima“, „mezirezortní diskusi o regulaci umělé inteligence“ a u regulace na úrovni EU herní prvky jako loot boxy, ověřování věku a algoritmy sociálních sítí."
+        }
+      ]
+    },
+    {
+      "pn": 2722,
+      "verze": "2026-12-18 08:36:16",
+      "verdikt": "drobnost",
+      "problemy": [
+        {
+          "pole": "v_praxi",
+          "zavaznost": "nizka",
+          "popis": "Tvrzení, že mateřské škole by z důvodu počtu nehrozil výmaz, je u právnické osoby vykonávající činnost mateřské i základní školy příliš jisté. PN v § 150 odst. 3 jen ruší slovo „mateřské“; první věta dál mluví o výmazu „školy nebo škol“ u právnické osoby, která nesplní podmínky § 179a, a druh mazané školy výslovně neomezuje.",
+          "doklad": "dále provede výmaz školy nebo škol z rejstříku škol a školských zařízení u právnické osoby, u které nejsou splněny podmínky podle § 179a",
+          "zdroj_dokladu": "pn:2722:prilozene_zneni",
+          "oprava": "Právnické osoby jen s mateřskou školou by pravidlo naplňovat nemusely a výmaz z tohoto důvodu by jim nehrozil. U osoby s mateřskou i základní školou by se děti z mateřské do počtu nezapočítaly. Pro odklad do 31. prosince 2028 by rozhodoval stav k 1. září 2027 a počítaly by se jen právnické osoby se základní nebo střední školou."
+        }
+      ]
+    }
+  ],
+  "duvody_skore": [
+    {
+      "klic": "mp_bill",
+      "verdikt": "sedi",
+      "popis": "Návrh je poslanecký a podle kroků nepostoupil do 2. čtení. Údaj o připomínkách vyžádaných vládou z podkladů ověřit nelze.",
+      "doklad": "Poslanecký návrh – text nepřipravovalo ministerstvo v připomínkovém řízení",
+      "zdroj_dokladu": "tisk:duvody"
+    }
+  ],
+  "rozbor_ai": [
+    {
+      "pn": 1749,
+      "verze": 2,
+      "verdikt": "chyba",
+      "problemy": [
+        {
+          "pole": "titulek",
+          "zavaznost": "stredni",
+          "popis": "Titulek „mobil používat pro výuku a komunikaci s rodiči“ vynechává jednu ze dvou nových výjimek, přístup k informačnímu systému školy (výjimku pro vzdělávání obsahuje už návrh). Místo zákonného zástupce uvádí rodiče a vynechává, že použití musí umožnit škola, školské zařízení nebo pedagog.",
+          "doklad": "škola nebo školské zařízení umožní dítěti nebo žákovi používat mobilní telefon za účelem přístupu k informačnímu systému",
+          "zdroj_dokladu": "pn:1749:text_zmen",
+          "oprava": "S povolením by mobil šel použít i pro školní systém a kontakt se zákonným zástupcem"
+        }
+      ]
+    },
+    {
+      "pn": 2722,
+      "verze": 2,
+      "verdikt": "drobnost",
+      "problemy": [
+        {
+          "pole": "titulek",
+          "zavaznost": "nizka",
+          "popis": "Titulek počítá „školy“, text ale právnické osoby vykonávající činnost základní nebo střední školy; jedna taková osoba může vykonávat činnost více škol (shrnutí to uvádí správně). Titulek také nezmiňuje, že PN z pravidla vyjímá mateřské školy.",
+          "doklad": "alespoň 2 právnické osoby vykonávající činnost základní nebo střední školy",
+          "zdroj_dokladu": "pn:2722:text_zmen"
+        }
+      ]
+    },
+    {
+      "pn": 1750,
+      "verze": 2,
+      "verdikt": "v_poradku",
+      "problemy": []
+    },
+    {
+      "pn": null,
+      "verze": 2,
+      "verdikt": "drobnost",
+      "problemy": [
+        {
+          "pole": "shrnuti",
+          "zavaznost": "nizka",
+          "popis": "Shrnutí neuvádí, že podle nového § 29a odst. 3 může školní nebo vnitřní řád omezit či zakázat telefony i dětem, žákům a studentům, na které se zákaz podle odst. 1 nevztahuje (s výjimkou použití ze zdravotních důvodů a kvůli speciálním vzdělávacím potřebám).",
+          "doklad": "Školní řád nebo vnitřní řád může dětem, žákům nebo studentům neuvedeným v odstavci 1 omezit nebo zakázat používání mobilního telefonu",
+          "zdroj_dokladu": "tisk:text_navrhu",
+          "oprava": "Vkládá § 29a, který s výjimkami zakazuje mobilní telefony dětem a žákům vyjmenovaným v odst. 1 a umožňuje školnímu či vnitřnímu řádu je omezit nebo zakázat i ostatním (s výjimkou použití ze zdravotních důvodů a kvůli speciálním vzdělávacím potřebám) a stanovit dětem, žákům a studentům povinnost telefon odložit nebo ho při porušení zákazu či omezení odevzdat. Ruší § 30 odst. 3 a upravuje odkaz v § 136."
+        }
+      ]
+    }
+  ],
+  "jine": [],
+  "kontrolor": "mir-novotny"
+}
